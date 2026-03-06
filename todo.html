@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Advanced To-Do List</title>
+
+<link rel="stylesheet" href="todo.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Task Manager</h1>
+
+<div class="filters">
+
+<button onclick="showAll()">All Tasks</button>
+<button onclick="showToday()">Today's Tasks</button>
+<button onclick="showYesterday()">Yesterday's Tasks</button>
+<button onclick="showTomorrow()">Tomorrow's Tasks</button>
+
+</div>
+
+<div class="input-area">
+
+<input id="taskInput" type="text" placeholder="Enter task name">
+
+<input id="taskDate" type="date">
+
+<input id="taskTime" type="time">
+
+<button onclick="addTask()">Save Task</button>
+
+</div>
+
+<ul id="taskList"></ul>
+
+</div>
+
+<script src="todo.js"></script>
+
+</body>
+</html>
